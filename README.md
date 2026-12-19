@@ -4,13 +4,13 @@
 
 [ "Estudiante de Ingeniería de Sistemas | Full-stack dev | Explorando data engineering"]
 
-[Portfolio](TU_LINK_PORTFOLIO) · [LinkedIn](https://www.linkedin.com/in/daniel-david-remolina-pinzon-0443a63ab) · [Email](mailto:daniel.remolina@estudiantesunibague.edu.co) 
+[Portfolio](https://portafolio-daniel-remolina.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/daniel-david-remolina-pinzon-0443a63ab) · [Email](mailto:daniel.remolina@estudiantesunibague.edu.co) 
 
 ---
 
 ### Stack
 
-![Stack](https://skillicons.dev/icons?i=python,django,react,postgres,java,git&theme=dark)
+![Stack](https://skillicons.dev/icons?i=python,django,react,js,java,spring,postgres,mongodb,docker,git&theme=dark)
 
 
 ---
@@ -19,9 +19,10 @@
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| **Inmobiliaria Remolina** | Aplicación web de bienes raíces con gestión de propiedades, imágenes y contacto de clientes. | Django · React · PostgreSQL/Supabase |
+| [**Inmobiliaria Remolina**](https://github.com/DanielRemolina-pro/Inmobiliaria-Remolina) | Aplicación web de bienes raíces con gestión de propiedades, imágenes y contacto de clientes. | Django · React · PostgreSQL/Supabase |
 | **Jarvis** | Asistente de voz local con reconocimiento de voz, TTS y control del PC. | Python · Ollama/Mistral |
-| **[NOMBRE_SISTEMA_TAMALES_LECHONA]** | Sistema de gestión para negocio de comida (pedidos, empleados, clientes). | Java · OOP |
+| [**Tamales y Lechona**](https://github.com/Azardep00/Distribuidoras---Tamales-y-Lechona) | Sistema de gestión para una distribuidora de tamales y lechona: API REST con autenticación JWT (productos, pedidos, proveedores, usuarios). Proyecto en equipo. | Java · Spring Boot · MongoDB · Docker |
+| [**Portafolio profesional**](https://portafolio-daniel-remolina.vercel.app/) | Mi sitio personal: diseño oscuro y responsive, proyectos, habilidades y descarga de hojas de vida (Software Developer y Data Analyst). | React · Vite · CSS |
 
 ---
 
@@ -30,4 +31,3 @@
 ![Stats](https://github-stats-extended.vercel.app/api?username=DanielRemolina-pro&show_icons=true&theme=dark)
 
 ![Snake animation](https://raw.githubusercontent.com/DanielRemolina-pro/DanielRemolina-pro/output/github-contribution-grid-snake-dark.svg)
-
